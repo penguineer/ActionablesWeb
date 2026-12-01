@@ -1,11 +1,11 @@
 {
   "dependencies": {
     "github-fork-ribbon-css": "^0.2.3",
-    "jquery": "^4.0.0",
+    "jquery": "^4.1.0",
     "remarkable": "^2.0.1"
   },
   "devDependencies": {
-    "vite": "^8.3.5"
+    "vite": "^8.4.0"
   },
   "scripts": {
     "dev": "vite",
