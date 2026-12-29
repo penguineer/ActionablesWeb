@@ -15,7 +15,8 @@ margin-left: auto;
 margin-right: auto;
 }
 
-h2 {
+.meta-box > h2,
+#actionables-box > h2 {
     border-bottom: 1px solid;
     border-right: 1px solid;
     border-bottom-right-radius: 10px;
